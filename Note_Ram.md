@@ -1,4 +1,4 @@
-# Note for Ram: the Harbor challenge in simple English
+# General Notes (Harbor challenge in simple English)
 
 ## The problem in one paragraph
 
