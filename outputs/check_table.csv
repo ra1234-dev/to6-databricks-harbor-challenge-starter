@@ -1,0 +1,6 @@
+what,years,eligible_rows,note,batch_size,capacity,capacity_cutoff,n_above_cutoff,n_equal_cutoff,n_flagged
+majority baseline: learn,2020-2022,2000,,,,,,,
+majority baseline: measure,2023,1000,accuracy 0.905 predicting 'no change',,,,,,
+logistic_regression on 2023,2023,1000,,1000,40,0.89544485284671271,39,1,40
+decision_tree on 2023,2023,1000,,1000,40,0.91734317343173355,26,31,40
+logistic_regression (chosen) on 2024,2024,500,,500,20,0.90331540204861227,19,1,20
